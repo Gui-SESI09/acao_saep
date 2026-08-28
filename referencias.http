@@ -1,0 +1,139 @@
+
+GET http://localhost:3000/usuarios
+
+###
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+    "nome": "Marcos Vinicius Silva Coelho",
+    "email": "marcos@gmail.com",
+    "senha": "12345",
+    "perfil": "almoxarife"
+}
+
+###
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+    "nome": "João Pedro",
+    "email": "joao@gmail.com",
+    "senha": "12345",
+    "perfil": "comum"
+}
+
+###
+
+PUT http://localhost:3000/usuarios/1
+Content-Type: application/json
+
+{
+    "nome": "Marcos Vinicius Silva",
+    "email": "marcos@gmail.com",
+    "senha": "12345",
+    "perfil": "almoxarife"
+}
+
+###
+
+DELETE http://localhost:3000/usuarios/2
+
+###
+
+POST http://localhost:3000/login
+Content-Type: application/json
+
+{
+    "email": "marcos@gmail.com",
+    "senha": "12345"
+}
+
+###
+
+GET http://localhost:3000/produtos
+
+###
+
+GET http://localhost:3000/produtos?ordenado=true
+
+###
+
+GET http://localhost:3000/produtos?busca=chave
+
+###
+
+POST http://localhost:3000/produtos
+Content-Type: application/json
+
+{
+    "nome": "Chave de Fenda Phillips 6x150mm",
+    "descricao": "Chave de fenda reforçada com revestimento isolante e ponta imantada",
+    "tamanho": 15.00,
+    "peso": 0.25,
+    "caracteristicas": "Cabo ergonômico emborrachado, ponta imantada, isolamento 1000V",
+    "quantidade": 15,
+    "quantidade_min": 5
+}
+
+###
+
+POST http://localhost:3000/produtos
+Content-Type: application/json
+
+{
+    "nome": "Luva de Proteção Nitrílica G",
+    "descricao": "Luva de segurança contra agentes químicos",
+    "tamanho": 10.00,
+    "peso": 0.08,
+    "caracteristicas": "Sem pó, textura antiderrapante na palma",
+    "quantidade": 6,
+    "quantidade_min": 10
+}
+
+###
+
+PUT http://localhost:3000/produtos/1
+Content-Type: application/json
+
+{
+    "nome": "Chave de Fenda Phillips 6x150mm Profissional",
+    "descricao": "Chave de fenda industrial com cabo anatômico",
+    "tamanho": 15.00,
+    "peso": 0.28,
+    "caracteristicas": "Cabo bimaterial, ponta imantada temperada",
+    "quantidade_min": 8
+}
+
+###
+
+DELETE http://localhost:3000/produtos/2
+
+###
+
+GET http://localhost:3000/movimentacoes
+
+###
+POST http://localhost:3000/movimentacoes
+Content-Type: application/json
+
+{
+    "produto_id": 1,
+    "usuario_id": 1,
+    "tipo": "entrada",
+    "quantidade": 10
+}
+
+###
+
+POST http://localhost:3000/movimentacoes
+Content-Type: application/json
+
+{
+    "produto_id": 1,
+    "usuario_id": 1,
+    "tipo": "saida",
+    "quantidade": 20
+}
